@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  nexus-backend:
+    build: .
+    image: nexus-node-backend:dev
+    container_name: nexus-backend
+    ports:
+      - "8080:8080"
+    environment:
+      - NEXUS_ENV=local
+    restart: unless-stopped
+
+
